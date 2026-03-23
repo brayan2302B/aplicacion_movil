@@ -1,0 +1,6 @@
+C:\Users\BRAYAN\Desktop\aplicacion\TaskManagerApp\android\app\.cxx\RelWithDebInfo\4w6p1m30\x86_64\RNCNetInfoSpec_autolinked_build\CMakeFiles\react_codegen_RNCNetInfoSpec.dir\RNCNetInfoSpec-generated.cpp.o
+C:\Users\BRAYAN\Desktop\aplicacion\TaskManagerApp\android\app\.cxx\RelWithDebInfo\4w6p1m30\x86_64\RNCNetInfoSpec_autolinked_build\CMakeFiles\react_codegen_RNCNetInfoSpec.dir\react\renderer\components\RNCNetInfoSpec\ComponentDescriptors.cpp.o
+C:\Users\BRAYAN\Desktop\aplicacion\TaskManagerApp\android\app\.cxx\RelWithDebInfo\4w6p1m30\x86_64\RNCNetInfoSpec_autolinked_build\CMakeFiles\react_codegen_RNCNetInfoSpec.dir\react\renderer\components\RNCNetInfoSpec\EventEmitters.cpp.o
+C:\Users\BRAYAN\Desktop\aplicacion\TaskManagerApp\android\app\.cxx\RelWithDebInfo\4w6p1m30\x86_64\RNCNetInfoSpec_autolinked_build\CMakeFiles\react_codegen_RNCNetInfoSpec.dir\react\renderer\components\RNCNetInfoSpec\Props.cpp.o
+C:\Users\BRAYAN\Desktop\aplicacion\TaskManagerApp\android\app\.cxx\RelWithDebInfo\4w6p1m30\x86_64\RNCNetInfoSpec_autolinked_build\CMakeFiles\react_codegen_RNCNetInfoSpec.dir\react\renderer\components\RNCNetInfoSpec\ShadowNodes.cpp.o
+C:\Users\BRAYAN\Desktop\aplicacion\TaskManagerApp\android\app\.cxx\RelWithDebInfo\4w6p1m30\x86_64\RNCNetInfoSpec_autolinked_build\CMakeFiles\react_codegen_RNCNetInfoSpec.dir\react\renderer\components\RNCNetInfoSpec\States.cpp.o

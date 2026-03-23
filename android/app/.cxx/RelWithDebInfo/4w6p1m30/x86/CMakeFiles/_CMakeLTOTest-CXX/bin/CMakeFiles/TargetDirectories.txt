@@ -1,0 +1,4 @@
+C:/Users/BRAYAN/Desktop/aplicacion/TaskManagerApp/android/app/.cxx/RelWithDebInfo/4w6p1m30/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/foo.dir
+C:/Users/BRAYAN/Desktop/aplicacion/TaskManagerApp/android/app/.cxx/RelWithDebInfo/4w6p1m30/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/boo.dir
+C:/Users/BRAYAN/Desktop/aplicacion/TaskManagerApp/android/app/.cxx/RelWithDebInfo/4w6p1m30/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/edit_cache.dir
+C:/Users/BRAYAN/Desktop/aplicacion/TaskManagerApp/android/app/.cxx/RelWithDebInfo/4w6p1m30/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/rebuild_cache.dir

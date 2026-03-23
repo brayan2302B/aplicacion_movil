@@ -1,0 +1,8 @@
+# Solo ignoramos lo que realmente pesa o es basura temporal
+node_modules/
+.DS_Store
+*.log
+.gradle/
+build/
+.metro-health-check*
+/coverage
